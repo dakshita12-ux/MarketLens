@@ -1,0 +1,6 @@
+{
+  "name": "MarketLens Advisor",
+  "description": "Post-harvest decision support tool helping smallholder farmers and extension workers compare selling now, storing, or transporting crops with transparent net income, risk, and confidence estimates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
